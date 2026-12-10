@@ -67,6 +67,7 @@ Curated list of awesome Emscripten ports (Apps, Games, Libraries)
 * [Magic Sushi](https://github.com/EXL/Magic-Sushi)
 * [Master of Orion](https://github.com/midzer/1oom)
 * [Mega Mario](https://github.com/midzer/megamario)
+* [Metacube](https://github.com/metacube-games/metacube.games) - Multiplayer 3D voxel browser MMO with a C++20/Emscripten WebAssembly chunked greedy meshing and lighting engine
 * [Minecraft 4k](https://github.com/midzer/m4kc)
 * [MiniSlug](https://github.com/midzer/minislug)
 * [Neverball](https://github.com/Neverball/neverball)
