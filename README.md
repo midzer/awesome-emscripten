@@ -63,6 +63,7 @@ Curated list of awesome Emscripten ports (Apps, Games, Libraries)
 * [Jazz Jackrabbit](https://github.com/midzer/openjazz)
 * [Jazz Jackrabbit 2](https://github.com/deathkiller/jazz2-native)
 * [Jump 'n Bump](https://github.com/midzer/jumpnbump)
+* [Lantern Dynasty](https://lanterndynasty.com/play/?utm_source=awesome_emscripten&utm_medium=directory&utm_campaign=browser_launch) - Online action RPG with a C++20 client compiled to WebAssembly with Emscripten.
 * [LBreakoutHD](https://github.com/midzer/lbreakouthd)
 * [Li-Ri](https://github.com/midzer/Li-Ri)
 * [Magic Sushi](https://github.com/EXL/Magic-Sushi)
