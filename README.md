@@ -63,6 +63,7 @@ Curated list of awesome Emscripten ports (Apps, Games, Libraries)
 * [Jazz Jackrabbit](https://github.com/midzer/openjazz)
 * [Jazz Jackrabbit 2](https://github.com/deathkiller/jazz2-native)
 * [Jump 'n Bump](https://github.com/midzer/jumpnbump)
+* [Keypad Era](https://xianliflc.github.io/java_port_games/index.en.html) - Unofficial browser ports of old Java (J2ME) phone games, built with Godot.
 * [LBreakoutHD](https://github.com/midzer/lbreakouthd)
 * [Li-Ri](https://github.com/midzer/Li-Ri)
 * [Magic Sushi](https://github.com/EXL/Magic-Sushi)
